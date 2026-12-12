@@ -84,5 +84,5 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na FATEC** e técnica 
 </div>
 
 <div align="center">
-<sub>Feito com 💜 e muito lilás</sub>
+<sub>rodriguesemily1605@gmail.com</sub>
 </div>
