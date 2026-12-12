@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="LINK_DO_PORTFOLIO"><img src="https://img.shields.io/badge/Portf%C3%B3lio-b99cff?style=for-the-badge&logo=vercel&logoColor=170c33" /></a>
+<a href="https://emilyrodrigues.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-b99cff?style=for-the-badge&logo=vercel&logoColor=170c33" /></a>
 <a href="https://www.linkedin.com/in/emily-rodrigues-b92281314"><img src="https://img.shields.io/badge/LinkedIn-9a72ff?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://elomaterno.netlify.app"><img src="https://img.shields.io/badge/EloMaterno-ff9fd6?style=for-the-badge&logo=netlify&logoColor=170c33" /></a>
 
